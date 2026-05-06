@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f8f8f8;
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+}
+
+.logo{
+  font-weight:bold;
+  font-size:22px;
+}
+
+nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:#555;
+}
+
+.btn-orange{
+  background:#ff6a3d;
+  color:#fff;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+}
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:60px;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero-text h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero-text p{
+  color:#666;
+  margin-bottom:25px;
+}
+
+.btn-blue{
+  background:#5b5bd6;
+  color:#fff;
+  padding:12px 25px;
+  border:none;
+  border-radius:8px;
+}
+.logo-box{
+  width:100px;
+  height:40px;
+  background:#e0e0e0;
+}
+.features{
+  padding:80px 60px;
+}
+
+.feature-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:80px;
+}
+
+.feature-row.reverse{
+  flex-direction:row-reverse;
+}
+
+.feature-text{
+  max-width:450px;
+}
+
+.feature-text h2{
+  font-size:36px;
+  margin-bottom:15px;
+}
+
+.feature-text p{
+  color:#666;
+  margin-bottom:15px;
+}
+
+.feature-text a{
+  color:#5b5bd6;
+  text-decoration:none;
+  font-weight:bold;
+}
+.feature-img{
+  width:350px;
+  height:350px;
+  background:#ddd;
+  border-radius:10px;
+}
+.top-features{
+  display:flex;
+  justify-content:space-around;
+  padding:60px;
+  text-align:center;
+}
+
+.top-box{
+  max-width:200px;
+}
+
+.icon{
+  width:60px;
+  height:60px;
+  background:#ddd;
+  margin:0 auto 15px;
+  border-radius:10px;
+}
+
+.top-box p{
+  color:#777;
+  font-size:14px;
+}
+.pricing{
+  padding:80px 60px;
+}
+
+.pricing-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:50px;
+}
+
+.pricing-header h2{
+  font-size:40px;
+  max-width:400px;
+}
+
+.toggle button{
+  padding:10px 20px;
+  border:none;
+  background:#eee;
+  cursor:pointer;
+}
+
+.toggle .active{
+  background:#5b5bd6;
+  color:#fff;
+  border-radius:8px;
+}
+
+/* CARDS */
+.pricing-cards{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.card{
+  background:#f1f1f1;
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  flex:1;
+}
+
+.card h1{
+  margin:20px 0;
+}
+
+.card span{
+  font-size:14px;
+}
+
+.card button{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+}
+
+/* ACTIVE CARD */
+.active-card{
+  background:#ff6a3d;
+  color:#fff;
+}
+
+.active-card button{
+  background:#8c2f1c;
+  color:#fff;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">logoipsum</div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Pricing</a>
+    <a href="#">Blog</a>
+  </nav>
+
+  <button class="btn-orange">Get Started</button>
+</header>
+
+<section class="hero">
+
+  <div class="hero-text">
+    <h1>Grow your subscription business</h1>
+    <p>
+      Outcome-centered products that reduce churn, optimize pricing,
+      and grow your subscription business end-to-end.
+    </p>
+    <button class="btn-blue">Get Started</button>
+  </div>
+  <img src="/pose_7.png" alt="">
+</section>
+<section class="features">
+
+  <div class="feature-row">
+    <img src="/Content Image.png" alt="">
+
+    <div class="feature-text">
+      <h2>Subscription index</h2>
+      <p>
+        A daily dataset to keep you up to date on subscription market
+        trends and what's happening in your vertical.
+      </p>
+      <a href="#">Learn more</a>
+    </div>
+  </div>
+  <div class="feature-row reverse">
+    <div class="feature-text">
+      <h2>In-depth metrics</h2>
+      <p>
+        Accurate, real-time reporting at your fingertips.
+        Getting data has never been easier.
+      </p>
+      <a href="#">Learn more</a>
+    </div>
+    <img src="/Content Image 02.png" alt="">
+  </div>
+</section>
+</section>
+<!-- PRICING -->
+<section class="pricing">
+
+  <div class="pricing-header">
+    <h2>Get the right plan for future product.</h2>
+
+    <div class="toggle">
+      <button class="active">Yearly</button>
+      <button>Monthly</button>
+    </div>
+  </div>
+
+  <div class="pricing-cards">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <h4>Starter</h4>
+      <h1>Free</h1>
+      <p>1 Website</p>
+      <p>5 GB Hosting</p>
+      <p>Limited Support</p>
+      <button>Get Started</button>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card active-card">
+      <h4>Premium</h4>
+      <h1>$29<span>/month</span></h1>
+      <p>10 Website</p>
+      <p>15 GB Hosting</p>
+      <p>Premium Support</p>
+      <button>Get Started</button>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <h4>Enterprise</h4>
+      <h1>$49<span>/month</span></h1>
+      <p>Unlimited Website</p>
+      <p>50 GB Hosting</p>
+      <p>Premium Support</p>
+      <button>Get Started</button>
+    </div>
+
+  </div>
+
+</section>
+</body>
+</html>
